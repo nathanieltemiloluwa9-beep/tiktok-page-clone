@@ -1,0 +1,17 @@
+{
+"builds": [
+{
+"src": "app.py",
+"use": "@vercel/python"
+}
+],
+"routes": [
+{ "src": "/(.*)", "dest": "app.py" }
+],
+"env": {
+"MONGO_URI": "@mongo_uri",
+"MONGO_DB": "@mongo_db",
+"MONGO_COL": "@mongo_col",
+"LOG_BACKEND": "@log_backend"
+}
+}
